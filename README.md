@@ -1,8 +1,6 @@
 ### Hi there, I'm Sule Ozturk 👋
 
 **Physics Engineer | M.B.A. | M.Sc. Candidate in Mechanical Engineering (Full Scholarship)**  
-*Bridging Classical Thermo-Fluid Physics with Physics-Informed Machine Learning & Real-Time Digital Twins*
-
 ---
 
 ### 🚀 About Me
