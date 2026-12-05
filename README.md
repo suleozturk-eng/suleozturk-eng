@@ -1,16 +1,39 @@
-## Hi there 👋
+### Hi there, I'm Sule Ozturk 👋
 
-<!--
-**suleozturk-eng/suleozturk-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Physics Engineer | M.B.A. | M.Sc. Candidate in Mechanical Engineering (Full Scholarship)**  
+*Bridging Classical Thermo-Fluid Physics with Physics-Informed Machine Learning & Real-Time Digital Twins*
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+I am a multidisciplinary R&D engineer with **10+ years of experience** spanning thermal/optical simulation (3D CFD, ANSYS Icepak, LightTools), semiconductor nanofabrication, and energy technologies. Currently, I focus on transforming computationally expensive 3D CFD simulations into **real-time ML Surrogate Models**, achieving **~600,000× speedup** and optimizing data center cooling energy under **ASHRAE TC 9.9** standards.
+
+- 🔭 **Currently working on:** 3D CFD + ML Surrogate Modeling M.Sc. Thesis at Özyeğin University
+- 🧠 **Core Focus:** Physics-Informed ML, Thermal Digital Twins, Conjugate Heat Transfer, Design of Experiments (LHS)
+- 💼 **Open to:** Remote & Hybrid Full-Time Roles (*Thermal/CFD Engineer, Physics-AI Engineer, Digital Twin Specialist*)
+- 📫 **Reach me:**  `suleozt@gmail.com`
+
+---
+
+### 🛠️ Tech Stack & Simulation Tools
+
+![Python](https://shields.io)
+![scikit-learn](https://shields.io)
+![Streamlit](https://shields.io)
+![ANSYS](https://shields.io)
+![SimScale](https://shields.io)
+
+* **Thermal & Optical Simulation:** 3D CFD (SimScale, $k\text{-}\omega$ SST), ANSYS Icepak, LightTools, Mesh Independence (GCI), ASHRAE TC 9.9
+* **Physics-AI & Optimization:** SVR (RBF Kernel), Gaussian Process, LOOCV, Latin Hypercube Sampling (LHS), SLSQP Optimization, FAIR Pipelines
+* **Hardware & Quality Standards:** Cleanroom Nanofabrication (Photolithography, PECVD, Sputter, AFM, XRD), ISO 9001/14001, MIL-STD 810F/810G
+
+---
+
+### 🌟 Featured Physics-AI Projects
+
+#### 1. [Data Center Thermal Digital Twin & ML Surrogate Optimizer](https://github.com)
+- Combines 3D $k\text{-}\omega$ SST CFD simulations with Python SVR (RBF kernel) in an interactive Streamlit Digital Twin.
+- **Impact:** Achieved $MAE = 0.1537\,^\circ\text{C}$ and $R^2 = 0.8732$ under zero-leakage LOOCV, reducing single-scenario evaluation from **~10 minutes to <1 ms** while optimizing fan power ($P \propto V^3$) within ASHRAE Class A2 limits ($\le 35\,^\circ\text{C}$).
+
+#### 2. [SEMUR – Autonomous Local Physics-AI Engineer](https://github.com)
+- Offline local physics-AI simulation and cooling optimization engine trained on 3D CFD datasets for rapid thermal design exploration without cloud dependency.
