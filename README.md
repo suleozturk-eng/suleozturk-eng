@@ -35,3 +35,10 @@ I am a multidisciplinary R&D engineer with **10+ years of experience** spanning 
 
 #### 2. [SEMUR – Autonomous Local Physics-AI Engineer](https://github.com)
 - Offline local physics-AI simulation and cooling optimization engine trained on 3D CFD datasets for rapid thermal design exploration without cloud dependency.
+- ### Direct-to-Chip Liquid Cooling Thermo-Hydraulic Digital Twin
+* **Tech Stack:** OpenFOAM 14 (`foamRun -solver fluid`), Python, Scikit-Learn (Ridge / SVR), Streamlit, Plotly
+* **Live Demonstrator:** [liquid-cooling-digital-twin.streamlit.app](https://streamlit.app)
+* Developed a real-time reduced-order thermo-hydraulic surrogate digital twin trained on a 25-point Latin Hypercube Sampling (LHS) 3D Boussinesq CFD dataset ($100 \times 50 \times 10\text{ mm}$ cold plate channel).
+* Achieved a **~39,345× computational speedup** (reducing evaluation time from ~44 s to **1.12 ms**) with LOOCV accuracy of **$R^2 = 0.974$** ($\text{MAE}: \pm 3.54\text{ }^\circ\text{C}$) for maximum chip junction temperature and **$R^2 = 0.979$** ($\text{MAE}: \pm 6.00\text{ Pa}$) for channel pressure drop.
+* Deployed an interactive safety-aware web dashboard enforcing an **$80.0\text{ }^\circ\text{C}$ operational guardrail** below the $85.0\text{ }^\circ\text{C}$ silicon limit for real-time Coolant Distribution Unit (CDU) control, accompanied by a technical preprint.
+
