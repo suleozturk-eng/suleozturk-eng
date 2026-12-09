@@ -1,5 +1,5 @@
 # Hi there, I'm Sule Ozturk 👋
-**Physics Engineer | M.B.A. 
+**Physics Engineer | M.B.A. | M.Sc. Candidate in Mechanical Engineering (Full Scholarship)**  
 
 [![GitHub](https://shields.io)](https://github.com)
 [![Email](https://shields.io)](mailto:suleozt@gmail.com)
