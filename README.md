@@ -3,6 +3,7 @@
 
 [![GitHub](https://shields.io)](https://github.com)
 [![Email](https://shields.io)](mailto:suleozt@gmail.com)
+<a href="https://lounge.ai/@suleozt"><img src="https://lounge.ai/api/badge/suleozt" alt="Sule Ozturk on AI Lounge" height="28"></a>
 
 
 ---
