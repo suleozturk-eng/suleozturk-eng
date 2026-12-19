@@ -11,7 +11,7 @@
 ### 🚀 About Me
 I am a multidisciplinary R&D engineer with **10+ years of experience** bridging **thermal/optical simulation** (3D CFD, OpenFOAM, ANSYS Icepak, LightTools), **semiconductor nanofabrication**, and **energy technologies**. Currently, I specialize in transforming computationally expensive 3D CFD simulations into real-time **ML Surrogate Models**—achieving up to **~600,000× speedup** while optimizing data center cooling energy under **ASHRAE TC 9.9** standards.
 
-* 🔭 **Currently working on:** 3D CFD + ML Surrogate Modeling M.Sc. Thesis at Özyeğin University
+* 🔭 **Currently working on:** 3D CFD + ML Surrogate Modeling 
 * 🧠 **Core Focus:** Physics-Informed ML, Thermal Digital Twins, Direct-to-Chip Liquid Cooling, Design of Experiments (LHS)
 * 💼 **Open to:** Remote & Hybrid Full-Time Roles (*Thermal/CFD Engineer, Physics-AI Engineer, Digital Twin Specialist*)
 
