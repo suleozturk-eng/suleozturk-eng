@@ -1,10 +1,10 @@
 Hi there, I'm Sule Ozturk 👋
 
 Physics Engineer (B.Sc.) | M.B.A. (Digital Transformation)
-
 Bridging High-Fidelity 3D CFD Simulations, Real-Time Physics-AI Digital Twins & Strategic R&D
 
-<a href="https://lounge.ai/@suleozt"><img src="https://lounge.ai/api/badge/suleozt" alt="Sule Ozturk on AI Lounge" height="28"></a>
+
+
 
 🚀 About Me
 
@@ -20,8 +20,12 @@ I am a multidisciplinary R&D engineer and technical leader with 10+ years of exp
 
 • 💼 Open to: Global Remote (EOR) & Hybrid Full-Time Roles (Physics-AI Engineer, Thermal/CFD Engineer, Digital Twin Specialist)
 
-
 🛠️ Tech Stack & Simulation Tools
+
+
+
+
+
 
 • Thermal & Optical Simulation: 3D CFD (OpenFOAM 14, SimScale, k-ω SST, Boussinesq), ANSYS Icepak, LightTools, Conjugate & Convective Heat Transfer, Mesh Independence (GCI), ASHRAE TC 9.9
 • Physics-AI & Optimization: Ridge Regression, SVR (RBF Kernel), Gaussian Process, LOOCV, Latin Hypercube Sampling (LHS), SLSQP Optimization, FAIR Pipelines
@@ -32,7 +36,7 @@ I am a multidisciplinary R&D engineer and technical leader with 10+ years of exp
 
 1. Direct-to-Chip Liquid Cooling Thermo-Hydraulic Digital Twin
 
-🔗 GitHub Repo  |  🚀 Launch Live Ap
+🔗 GitHub Repo | 🚀 Launch Live App
 
 Real-time reduced-order thermo-hydraulic surrogate trained on automated OpenFOAM 14 (foamRun -solver fluid) 3D Boussinesq CFD simulations across a 25-point LHS cold plate design space (100 × 50 × 10 mm; 0.20–2.50 m/s; 200–1,500 W).
 • Accuracy & Speedup: Achieved a ~39,345× computational speedup (~44 s to 1.12 ms) with LOOCV accuracy of R² = 0.97 (MAE: ± 3.54 °C) for maximum chip junction temperature and R² = 0.98 (MAE: ± 6.00 Pa) for channel pressure drop.
@@ -40,7 +44,7 @@ Real-time reduced-order thermo-hydraulic surrogate trained on automated OpenFOAM
 
 2. Real-Time Data Center Thermal Digital Twin & ML Surrogate Optimizer
 
-🔗 GitHub Repo  |  🚀 Launch Live App
+🔗 GitHub Repo | 🚀 Launch Live App
 
 Combines 3D k-ω SST CFD convective heat transfer simulations (SimScale) with a Python SVR (RBF kernel) model inside an interactive Streamlit Digital Twin across a multi-parameter operational envelope (0.1–2.5 m/s; 1,000–5,000 W).
 • Accuracy & Speedup: Benchmarked Ridge, Gaussian Process, and SVR (RBF) under zero-leakage LOOCV, achieving MAE = 0.15 °C and R² = 0.87 while cutting runtime from ~10 minutes to <1 ms (~600,000× speedup).
@@ -48,6 +52,6 @@ Combines 3D k-ω SST CFD convective heat transfer simulations (SimScale) with a 
 
 3. SEMUR – Autonomous Local Physics-AI Engineering Engine
 
-🔗 GitHub Repo  |  🚀 Launch Live App
+🔗 GitHub Repo | 🚀 Launch Live App
 
 Standalone, zero-cloud local Physics-AI simulation and cooling optimization engine trained on 3D k-ω SST CFD datasets for rapid, air-gapped thermal design exploration in data-sensitive defense and R&D environments.
