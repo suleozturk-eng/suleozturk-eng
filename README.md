@@ -4,8 +4,9 @@
 
 [![GitHub](https://shields.io)](https://github.com)
 [![Email](https://shields.io)](mailto:suleozt@gmail.com)
-[![Location](https://shields.io)](https://github.com)
-[![AI Lounge](https://shields.io)](https://lounge.ai)
+[![Location](https://shields.io)](https://github.com/suleozturk-eng)
+
+<a href="https://lounge.ai/@suleozt"><img src="https://lounge.ai/api/badge/suleozt" alt="Sule Ozturk on AI Lounge" height="28"></a>
 
 ---
 
@@ -38,20 +39,26 @@ I am a multidisciplinary R&D engineer and technical leader with **10+ years of e
 ### 🌟 Featured Physics-AI & Digital Twin Projects
 
 #### 1. Direct-to-Chip Liquid Cooling Thermo-Hydraulic Digital Twin
-🔗 **[GitHub Repo](https://github.com/suleozturk-eng)** | 🚀 **[Launch Live App](https://streamlit.app)**
+🔗 **[GitHub Repo](https://github.com/suleozturk-eng)**
+
+🚀 **[Launch Live App](https://liquid-cooling-digital-twin.streamlit.app/)**
 
 Real-time reduced-order thermo-hydraulic surrogate trained on automated OpenFOAM 14 (`foamRun -solver fluid`) 3D Boussinesq CFD simulations across a 25-point LHS cold plate design space (100 × 50 × 10 mm; 0.20–2.50 m/s; 200–1,500 W).
 - **Accuracy & Speedup:** Achieved a **~39,345× computational speedup** (~44 s to 1.12 ms) with LOOCV accuracy of **R² = 0.97 (MAE: ± 3.54 °C)** for maximum chip junction temperature and **R² = 0.98 (MAE: ± 6.00 Pa)** for channel pressure drop.
 - **Safety & CDU Governance:** Deployed an interactive web dashboard enforcing an **80.0 °C operational guardrail** below the **85.0 °C critical silicon threshold** for real-time Coolant Distribution Unit (CDU) control.
 
 #### 2. Real-Time Data Center Thermal Digital Twin & ML Surrogate Optimizer
-🔗 **[GitHub Repo](https://github.com/suleozturk-eng)** | 🚀 **[Launch Live App](https://streamlit.app)**
+🔗 **[GitHub Repo](https://github.com/suleozturk-eng)**
+
+🚀 **[Launch Live App](https://cfd-thermal-digital-twin-brb2yfogirmjng9m5hjuft.streamlit.app/)**
 
 Combines 3D k-ω SST CFD convective heat transfer simulations (SimScale) with a Python SVR (RBF kernel) model inside an interactive Streamlit Digital Twin across a multi-parameter operational envelope (0.1–2.5 m/s; 1,000–5,000 W).
 - **Accuracy & Speedup:** Benchmarked Ridge, Gaussian Process, and SVR (RBF) under zero-leakage LOOCV, achieving **MAE = 0.15 °C** and **R² = 0.87** while cutting runtime from **~10 minutes to <1 ms (~600,000× speedup)**.
 - **Energy Optimization:** Optimizes fan power ($P \propto V^3$) in real time while strictly enforcing **ASHRAE Class A2** thermal limits (≤ 35 °C).
 
 #### 3. SEMUR – Autonomous Local Physics-AI Engineering Engine
-🔗 **[GitHub Repo](https://github.com/suleozturk-eng)** | 🚀 **[Launch Live App](https://streamlit.app)**
+🔗 **[GitHub Repo](https://github.com/suleozturk-eng)** 
+
+🚀 **[Launch Live App](https://semur-physics-ai-cb3vf9ou4uahcvcpm7zv8m.streamlit.app/)**
 
 Standalone, zero-cloud local Physics-AI simulation and cooling optimization engine trained on 3D k-ω SST CFD datasets for rapid, air-gapped thermal design exploration in data-sensitive defense and R&D environments.
