@@ -11,10 +11,15 @@ Bridging High-Fidelity 3D CFD Simulations, Real-Time Physics-AI Digital Twins & 
 I am a multidisciplinary R&D engineer and technical leader with 10+ years of experience spanning thermal/optical simulation (3D CFD, OpenFOAM, ANSYS Icepak, LightTools), cleanroom semiconductor nanofabrication, and energy technologies. Combining a Physics Engineering foundation and Mechanical Engineering graduate coursework with a Thesis M.B.A. in Digital Transformation, I translate computationally expensive 3D physics simulations into cloud-deployed, real-time ML Surrogate Models—achieving up to ~600,000× speedup while driving operational efficiency, PUE reduction, and CAPEX/OPEX optimization under ASHRAE TC 9.9 standards.
 
 • 🔭 Currently working on: 3D CFD + ML Surrogate Modeling & Automated FAIR Pipelines
+
 • 🧠 Core Focus: Physics-Informed ML, Thermal Digital Twins, Direct-to-Chip Liquid Cooling, Design of Experiments (LHS)
+
 • 🔬 R&D & Multi-Consortium Track Record: Served as a Research Engineer at NANOTAM (Nanotechnology Research Center, Bilkent University, under Director Prof. Dr. Ekmel Özbay) and previously within Bilkent's Dept. of EEE—utilizing UNAM cleanroom facilities for semiconductor nanofabrication across ASELSAN, TÜBİTAK, BOREN, and EU COST Actions projects; later secured a SANTEZ industrial R&D grant and contributed to İSTKA project development under Prof. Dr. Mehmet Arık at Özyeğin University.
+
 • 🏆 Recognition & Publications: 7th Place nationwide in İnovaLİG (Innovation Organization & Culture, out of 488 companies); peer-reviewed author in Journal of Advanced Science Letters & Microwave and Optical Technology Letters.
+
 • 💼 Open to: Global Remote (EOR) & Hybrid Full-Time Roles (Physics-AI Engineer, Thermal/CFD Engineer, Digital Twin Specialist)
+
 
 🛠️ Tech Stack & Simulation Tools
 
