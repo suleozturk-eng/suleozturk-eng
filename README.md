@@ -1,6 +1,7 @@
 Hi there, I'm Sule Ozturk 👋
 
 Physics Engineer (B.Sc.) | M.B.A. (Digital Transformation)
+
 Bridging High-Fidelity 3D CFD Simulations, Real-Time Physics-AI Digital Twins & Strategic R&D
 
 
