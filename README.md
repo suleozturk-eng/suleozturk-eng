@@ -34,10 +34,6 @@ I am a multidisciplinary R&D engineer and technical leader with 10+ years of exp
 
 https://liquid-cooling-digital-twin.streamlit.app/
 
-GitHub Repo 
-
-Live App
-
 Real-time reduced-order thermo-hydraulic surrogate trained on automated OpenFOAM 14 (foamRun -solver fluid) 3D Boussinesq CFD simulations across a 25-point LHS cold plate design space (100 × 50 × 10 mm; 0.20–2.50 m/s; 200–1,500 W).
 
 • Accuracy & Speedup: Achieved a ~39,345× computational speedup (~44 s to 1.12 ms) with LOOCV accuracy of R² = 0.97 (MAE: ± 3.54 °C) for maximum chip junction temperature and R² = 0.98 (MAE: ± 6.00 Pa) for channel pressure drop.
@@ -48,10 +44,6 @@ Real-time reduced-order thermo-hydraulic surrogate trained on automated OpenFOAM
    
 https://cfd-thermal-digital-twin-brb2yfogirmjng9m5hjuft.streamlit.app/
 
-GitHub Repo
-
-Live App
-
 Combines 3D k-ω SST CFD convective heat transfer simulations (SimScale) with a Python SVR (RBF kernel) model inside an interactive Streamlit Digital Twin across a multi-parameter operational envelope (0.1–2.5 m/s; 1,000–5,000 W).
 
 • Accuracy & Speedup: Benchmarked Ridge, Gaussian Process, and SVR (RBF) under zero-leakage LOOCV, achieving MAE = 0.15 °C and R² = 0.87 while cutting runtime from ~10 minutes to <1 ms (~600,000× speedup).
@@ -61,9 +53,5 @@ Combines 3D k-ω SST CFD convective heat transfer simulations (SimScale) with a 
 3. SEMUR – Autonomous Local Physics-AI Engineering Engine
    
 https://semur-physics-ai-cb3vf9ou4uahcvcpm7zv8m.streamlit.app/
-
-GitHub Repo 
-
-Live App
 
 Standalone, zero-cloud local Physics-AI simulation and cooling optimization engine trained on 3D k-ω SST CFD datasets for rapid, air-gapped thermal design exploration in data-sensitive defense and R&D environments.
