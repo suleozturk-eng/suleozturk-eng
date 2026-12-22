@@ -5,6 +5,8 @@
 [![GitHub](https://shields.io)](https://github.com)
 [![Email](https://shields.io)](mailto:suleozt@gmail.com)
 [![Location](https://shields.io)](https://github.com/suleozturk-eng)
+[![ORCID](https://shields.io)](https://orcid.org/0009-0004-8791-2412)
+
 
 <a href="https://lounge.ai/@suleozt"><img src="https://lounge.ai/api/badge/suleozt" alt="Sule Ozturk on AI Lounge" height="28"></a>
 
