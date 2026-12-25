@@ -36,8 +36,11 @@ Combining a Physics Engineering foundation and Mechanical Engineering graduate c
 
 
 Real-time reduced-order thermo-hydraulic surrogate trained on high-fidelity 3D CFD simulations across a multi-parameter cold plate operational envelope (0.20–2.50 m/s; 200–1,500 W).
+
 • Accuracy & Speedup: Achieved a ~39,345× computational speedup (~44 s to 1.12 ms) with cross-validated accuracy of R² = 0.97 (MAE: ± 3.54 °C) for maximum chip junction temperature and R² = 0.98 (MAE: ± 6.00 Pa) for channel pressure drop.
+
 • Safety & CDU Governance: Deployed an interactive web dashboard enforcing an 80.0 °C operational guardrail below the 85.0 °C critical silicon threshold for real-time Coolant Distribution Unit (CDU) control.
+
 
 2. Real-Time Data Center Thermal Digital Twin & ML Surrogate Optimizer
 
