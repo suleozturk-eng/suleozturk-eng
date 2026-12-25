@@ -54,6 +54,5 @@ Integrates 3D convective heat transfer CFD datasets with a real-time ML surrogat
 
 🔗 Project Overview | 🚀 Launch Demo 
 
-(Proprietary Architecture – IP Protection Pending)
 Standalone, zero-cloud local Physics-AI simulation and cooling optimization engine engineered for rapid, air-gapped thermal design exploration in data-sensitive defense and R&D environments.
 • Key Capabilities: Enables sub-second thermal field estimation and boundary condition optimization without external cloud dependencies, ensuring full compliance with strict defense/industrial data security protocols.
